@@ -7,4 +7,4 @@ calculates triage priority, and tracks cumulative risk scores per patient.
 
 Built using: Inheritance, Polymorphism, Abstract Classes, Templates, 
 Custom Exceptions, and Friend Functions.
-and was backed by 4 research paper and i nade this for my 1st year project
+and was backed by 4 research paper and i nade this for my 1st year project and will be making more changes on this
