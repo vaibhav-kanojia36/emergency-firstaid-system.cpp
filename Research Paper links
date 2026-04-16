@@ -1,30 +1,35 @@
-📚 Research Papers This Project Is Based On
+# 📚 Research Papers This Project Is Based On
 
-📄 Paper 1 — Clinical Decision Support System for Triage
-Used for: Patient triage prioritization logic
+## 📄 Paper 1 — Clinical Decision Support System for Triage
+**Used for:** Patient triage prioritization logic
 
-Inspired the triagePriority() function which classifies patients into priority levels (P1–P4) based on their age and condition severity. Elderly patients with high-severity conditions are escalated to immediate priority, directly reflecting how clinical decision support systems assist in emergency triage to ensure the most at-risk patients are treated first.
+Inspired the `triagePriority()` function which classifies patients into priority levels (P1–P4) based on their age and condition severity. Elderly patients with high-severity conditions are escalated accordingly.
 
 🔗 https://pubmed.ncbi.nlm.nih.gov/31980099/
 
-📄 Paper 2 — Vital Signs & Risk Scoring in Emergency Patients
-Used for: Pulse-based risk scoring system
+---
 
-Inspired the Risk scoring mechanism in the system. Abnormal pulse rates (above 100 or below 50 bpm) automatically increase the patient's risk score by 3 points at registration. Each emergency condition also carries a risk score that accumulates per patient, reflecting how vital sign monitoring and scoring systems help assess patient deterioration in real clinical settings.
+## 📄 Paper 2 — Vital Signs & Risk Scoring in Emergency Patients
+**Used for:** Pulse-based risk scoring system
+
+Inspired the Risk scoring mechanism in the system. Abnormal pulse rates (above 100 or below 50 bpm) automatically increase the patient's risk score by 3 points at registration. Each emergency condition contributes additively to the total risk score.
 
 🔗 https://pubmed.ncbi.nlm.nih.gov/10435245/
 
-📄 Paper 3 — Object-Oriented Programming for Healthcare Systems
-Used for: OOP architecture and emergency category classification
+---
 
-Inspired the overall OOP design of the system — using abstract classes, polymorphism, and inheritance to model different emergency types. The getCategory() method in the Emergency base class classifies conditions into Routine, Moderate, Urgent, and Critical Care, mirroring how healthcare software uses structured class hierarchies to represent and manage medical knowledge.
+## 📄 Paper 3 — Object-Oriented Programming for Healthcare Systems
+**Used for:** OOP architecture and emergency category classification
+
+Inspired the overall OOP design of the system — using abstract classes, polymorphism, and inheritance to model different emergency types. The `getCategory()` method in the Emergency base class classifies emergencies systematically.
 
 🔗 https://pmc.ncbi.nlm.nih.gov/articles/PMC2835641/
 
-📄 Paper 4 — Mutual-Aid Mobile App for Emergency Care (Feasibility Study)
-Used for: CPR guide and bystander first-aid concept
+---
 
-Inspired the showCPRGuide() function, which provides a standalone step-by-step CPR guide accessible directly from the main menu — designed for bystanders to act before professional help arrives. This paper studied how mobile apps can empower the general public to perform CPR and first aid, emphasizing that early intervention in the "golden rescue time" significantly improves survival rates.
+## 📄 Paper 4 — Mutual-Aid Mobile App for Emergency Care (Feasibility Study)
+**Used for:** CPR guide and bystander first-aid concept
+
+Inspired the `showCPRGuide()` function, which provides a standalone step-by-step CPR guide accessible directly from the main menu — designed for bystanders to act before professional help arrives.
 
 🔗 https://formative.jmir.org/2020/3/e15494/
-
