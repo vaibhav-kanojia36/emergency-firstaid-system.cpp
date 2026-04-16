@@ -1,4 +1,4 @@
-# emergency-firstaid-system.cpp
+# emergency-firstaid-system.cpp (a first year project for presentation)
 A C++ console-based Emergency First Aid System with patient triage, risk scoring, and real-time first aid guidance.
 🚑 Emergency First Aid System v2.0 — A C++ OOP project that registers 
 patients, assesses emergency conditions (Heart Attack, Stroke, Snake Bite 
